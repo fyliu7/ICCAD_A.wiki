@@ -26,7 +26,7 @@ general command
 
 -git
 
-  #clone      Clone a repository into a new directory
+  ##clone      Clone a repository into a new directory
 
 -tgz
 
