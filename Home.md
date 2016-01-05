@@ -11,8 +11,7 @@ Welcome to the VLSI-Testing wiki!
 # Final Project
 ## -original: command> git clone https://github.com/tinghuili/Testing_Final_Project.git
 # general command
-## -git
+## * git
 ### clone      Clone a repository into a new directory
-## -tgz
+## * tgz
 ### tar zxvf FileName.tgz
-
