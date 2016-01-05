@@ -20,3 +20,10 @@ Final Exam
 
 Final Project
 -original: command> git clone https://github.com/tinghuili/Testing_Final_Project.git
+
+general command
+-git
+  #clone      Clone a repository into a new directory
+-tgz
+  #tar zxvf FileName.tgz
+
