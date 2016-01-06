@@ -15,3 +15,5 @@ Welcome to the VLSI-Testing wiki!
 ### * clone      Clone a repository into a new directory
 ## - tgz
 ### * tar zxvf FileName.tgz
+## - rm 
+### * rm FileName
